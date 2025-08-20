@@ -1,0 +1,7 @@
+﻿## Interface: 110200
+## Title: WelTo |cff0070deGuild Welcomer|r
+## Notes: 在有人加入公会时自动发送欢迎信息。
+## Author: Gemini
+## Version: 12.0
+## SavedVariables: WelTo_GuildRoster
+WelTo.lua
